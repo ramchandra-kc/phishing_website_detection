@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+matplotlib
+jupyter
+seaborn
+imblearn
+tldextract
+whois
